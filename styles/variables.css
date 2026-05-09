@@ -1,0 +1,79 @@
+/* styles/variables.css */
+
+:root {
+  /* NAVY BLUE - Primary Color */
+  --color-navy: #1a3a52;
+  --color-navy-light: #2a4a62;
+  --color-navy-dark: #0f2539;
+  
+  /* CREAM - Warm Accent */
+  --color-cream: #f5e6d3;
+  --color-cream-light: #faf4ed;
+  --color-cream-dark: #e8d4c0;
+  
+  /* GOLD - Premium Highlight */
+  --color-gold: #c9a876;
+  --color-gold-light: #d9b896;
+  --color-gold-dark: #b8956a;
+  
+  /* NEUTRALS */
+  --color-white: #ffffff;
+  --color-light-gray: #f8f7f5;
+  --color-gray-100: #e8eaed;
+  --color-gray-200: #d1d5db;
+  --color-gray-500: #6b7280;
+  --color-gray-700: #374151;
+  --color-dark: #1a1a1a;
+  
+  /* SEMANTIC */
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1fa855;
+}
+
+/* TEXT COLORS */
+.text-navy { color: var(--color-navy); }
+.text-navy-light { color: var(--color-navy-light); }
+.text-navy-dark { color: var(--color-navy-dark); }
+.text-cream { color: var(--color-cream); }
+.text-gold { color: var(--color-gold); }
+.text-whatsapp { color: var(--color-whatsapp); }
+
+/* BACKGROUND COLORS */
+.bg-navy { background-color: var(--color-navy); }
+.bg-navy-light { background-color: var(--color-navy-light); }
+.bg-navy-dark { background-color: var(--color-navy-dark); }
+.bg-cream { background-color: var(--color-cream); }
+.bg-gold { background-color: var(--color-gold); }
+.bg-light-gray { background-color: var(--color-light-gray); }
+.bg-whatsapp { background-color: var(--color-whatsapp); }
+.bg-whatsapp-dark { background-color: var(--color-whatsapp-dark); }
+
+/* HOVER STATES */
+.hover\:bg-navy-dark:hover { background-color: var(--color-navy-dark); }
+.hover\:bg-gold-dark:hover { background-color: var(--color-gold-dark); }
+.hover\:bg-whatsapp-dark:hover { background-color: var(--color-whatsapp-dark); }
+.hover\:bg-cream:hover { background-color: var(--color-cream); }
+.hover\:text-gold:hover { color: var(--color-gold); }
+.hover\:text-navy:hover { color: var(--color-navy); }
+
+/* BORDER COLORS */
+.border-navy { border-color: var(--color-navy); }
+.border-gold { border-color: var(--color-gold); }
+.border-cream { border-color: var(--color-cream); }
+.border-navy-light { border-color: var(--color-navy-light); }
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.8s ease-out;
+}

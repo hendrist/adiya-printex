@@ -52,10 +52,9 @@ export default function Homepage() {
             </div>
           </div>
 
-          {/* Nav Links */}
+          {/* Nav Links - Hidden di mobile, show di desktop */}
           <div style={{
             display: 'none',
-            '@media (minWidth: 768px)': { display: 'flex' },
             gap: '32px',
             alignItems: 'center'
           }}>
